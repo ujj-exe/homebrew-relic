@@ -9,11 +9,19 @@ class Relic < Formula
       url "https://github.com/ujj-exe/relic/releases/download/v0.1.0/relic-aarch64-apple-darwin.tar.gz"
       sha256 "4054746756f4d94bfbc2ba34cbe9b6e5c73dd4bd261b0ad5665e70f79339ec44"
     end
+    on_intel do
+      url "https://github.com/ujj-exe/relic/releases/download/v0.1.0/relic-x86_64-apple-darwin.tar.gz"
+      sha256 "2fae827b4bebb39f9a116b075cdd5e5ec8fe4e4fddf84017249e87d2ba56e299"
+    end
   end
   on_linux do
     on_intel do
       url "https://github.com/ujj-exe/relic/releases/download/v0.1.0/relic-x86_64-unknown-linux-gnu.tar.gz"
       sha256 "55a802c4b8b863cc345bb81950cba6f0e44c9f44a347df11e95ae147cfa83a2d"
+    end
+    on_arm do
+      url "https://github.com/ujj-exe/relic/releases/download/v0.1.0/relic-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e396a42f88acd186c0d060984b82cac253ecc16a9a61eaaf16b219aacfb27227"
     end
   end
 
