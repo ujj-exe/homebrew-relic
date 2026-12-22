@@ -1,27 +1,27 @@
 class Relic < Formula
   desc "Memory for AI agents: local, fast, no model needed to store"
   homepage "https://github.com/ujj-exe/relic"
-  version "0.2.0"
+  version "0.3.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/ujj-exe/relic/releases/download/v0.2.0/relic-aarch64-apple-darwin.tar.gz"
-      sha256 "be301ba850a26c2727c3c7ee2c82a891c4e5ae6723b236ed6c8cbd2bb907ea82"
+      url "https://github.com/ujj-exe/relic/releases/download/v0.3.0/relic-aarch64-apple-darwin.tar.gz"
+      sha256 "490ca6cc2c10ace041c11a9fb74b65d71e574c09882ca9eee89e50f8ff082013"
     end
     on_intel do
-      url "https://github.com/ujj-exe/relic/releases/download/v0.2.0/relic-x86_64-apple-darwin.tar.gz"
-      sha256 "9bbba59005d27d02bea94ce3f746ddcbb4bfa49fc71d2f5aadd2c8e1f3acc99a"
+      url "https://github.com/ujj-exe/relic/releases/download/v0.3.0/relic-x86_64-apple-darwin.tar.gz"
+      sha256 "3910546027748d870e86348cde3689a50baa4deeafdab8c1f80e040ca29605e0"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/ujj-exe/relic/releases/download/v0.2.0/relic-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4a2d48081bfb409382304c59b062c4aa484f58dfd431cf5d22a92fac828ed64d"
+      url "https://github.com/ujj-exe/relic/releases/download/v0.3.0/relic-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "571c11ec17aa0e8807f3dd65dca4d34c05c2fcf7eac30f3f4e65f54e811a74f3"
     end
     on_arm do
-      url "https://github.com/ujj-exe/relic/releases/download/v0.2.0/relic-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2601693f7d841aac88076d94582447998d293ecbb39ef11ec3cd1513c61e3af9"
+      url "https://github.com/ujj-exe/relic/releases/download/v0.3.0/relic-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c44d0e0fbb39a6f5c7161562fe6a2043a43a33bf964b121513ae16bf17840dc2"
     end
   end
 
